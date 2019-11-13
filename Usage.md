@@ -13,6 +13,7 @@ T.2 -> $cd [japonicus dir]
 
     [main optimization options]
     -g for genetic algorithm;
+    -b for bayesian algorithm;
     
     [optional GA methods]
     -c to use an alternative ~experimental genetic algorithm internal representation;
